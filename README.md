@@ -18,6 +18,7 @@ L'objectif principal est d'étudier les ventes, les profits, les remises et les 
  ## 3. Présentation du Dataset
 Le projet utilise le jeu de données Sample_Superstore.csv, qui contient des informations relatives aux commandes, aux clients, aux produits, aux ventes, aux remises et aux bénéfices d'une entreprise commerciale.
 Ce dataset permet d'analyser les performances commerciales de l'entreprise et d'identifier les facteurs qui influencent les ventes et la rentabilité.
+
 #### 3.1. Caractéristiques du dataset
 Le dataset contient initialement :
 Nombre de lignes : 9 994.
@@ -25,6 +26,7 @@ Nombre de colonnes : 19.
 Période étudiée : du 03 janvier 2014 au 30 décembre 2017.
 Format du fichier : CSV.
 Les principales variables du dataset sont les suivantes :
+
 ### 1. Variables relatives aux commandes :
 Row ID : identifiant unique de chaque ligne.
 Order ID : identifiant de la commande.
