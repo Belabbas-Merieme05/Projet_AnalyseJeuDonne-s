@@ -23,7 +23,7 @@ Il permet d'étudier les performances commerciales de l'entreprise et d'identifi
 Les principales variables
 Les principales variables du dataset sont les suivantes :
 
-# 1. Variables relatives aux commandes :
+### 1. Variables relatives aux commandes :
 Row ID : identifiant unique de chaque ligne.
 Order ID : identifiant de la commande.
 Order Date : date de la commande.
