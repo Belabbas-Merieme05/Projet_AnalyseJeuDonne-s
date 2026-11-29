@@ -127,7 +127,7 @@ Le mois de novembre présente le chiffre d'affaires mensuel le plus élevé.
 ## 7. Visualisation des données
 Plusieurs graphiques ont été réalisés avec Matplotlib :
 - [Ventes et profits par catégorie](Images/fig1_categories.png).
-- [Profit par sous-catégorie](Imagess/fig2_sous_categories.png).
+- [Profit par sous-catégorie](Images/fig2_sous_categories.png).
 - [Ventes et profits par région](Images/fig3_regions.png).
 - [Profit selon les tranches de remise](Images/fig4_remises.png).
 - [Évolution des ventes et des profits par mois, et répartition du chiffre d'affaires par saison](Images/fig5_saisonnalite.png).
