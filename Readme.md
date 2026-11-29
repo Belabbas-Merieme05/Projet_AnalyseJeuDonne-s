@@ -90,8 +90,6 @@ Les indicateurs globaux obtenus sont :
 - La catégorie Office Supplies réalise 122 490,80 $ de profit.
 - La catégorie Furniture présente une marge relativement faible de 2,49 %.
 
-![Ventes, profit et marge par catégorie](figures/fig1_categories.png)
-
 ### 6.3 Analyse par sous-catégorie
 
 Les sous-catégories les plus rentables sont :
@@ -104,8 +102,6 @@ Les sous-catégories présentant des pertes sont :
 - Bookcases : -3 472,56 $.
 - Supplies : -1 189,10 $.
 
-![Profit par sous-catégorie](figures/fig2_sous_categories.png)
-
 ### 6.4 Analyse par segment de clientèle
 Le segment Consumer réalise le chiffre d'affaires le plus élevé avec 1 161 401,34 $.
 Le segment Home Office présente la meilleure marge, avec 14,05 %.
@@ -114,14 +110,10 @@ Le segment Home Office présente la meilleure marge, avec 14,05 %.
 La région West réalise le profit le plus élevé avec 108 418,45 $.
 La région Central présente la marge la plus faible avec 7,92 %.
 
-![Ventes, profit et remise moyenne par région](figures/fig3_regions.png)
-
 ### 6.6 Analyse de l'impact des remises
 L'analyse montre que les remises élevées peuvent avoir un effet négatif sur la rentabilité.
 Les transactions sans remise génèrent un profit total de 320 987,60 $.
 En revanche, les transactions avec une remise supérieure à 40 % enregistrent une perte de 99 558,59 $.
-
-![Profit total selon la tranche de remise](figures/fig4_remises.png)
 
 ### 6.7 Analyse temporelle et saisonnière
 L'analyse porte sur les ventes et les profits par mois et par année.
@@ -132,16 +124,14 @@ Les résultats montrent une progression du chiffre d'affaires annuel :
 - 2017 : 733 215,26 $.
 Le mois de novembre présente le chiffre d'affaires mensuel le plus élevé.
 
-![Ventes et profit par mois, part du chiffre d'affaires par saison](figures/fig5_saisonnalite.png)
-
 ## 7. Visualisation des données
 Plusieurs graphiques ont été réalisés avec Matplotlib :
-- Ventes et profits par catégorie : `figures/fig1_categories.png`.
-- Profit par sous-catégorie : `figures/fig2_sous_categories.png`.
-- Ventes et profits par région : `figures/fig3_regions.png`.
-- Profit selon les tranches de remise : `figures/fig4_remises.png`.
-- Évolution des ventes et des profits par mois, et répartition du chiffre d'affaires par saison : `figures/fig5_saisonnalite.png`.
-Les graphiques sont enregistrés dans le dossier `figures/`.
+- Ventes et profits par catégorie : Images/fig1_categories.png`.
+- Profit par sous-catégorie : Imagess/fig2_sous_categories.png`.
+- Ventes et profits par région : Images/fig3_regions.png`.
+- Profit selon les tranches de remise : Images/fig4_remises.png`.
+- Évolution des ventes et des profits par mois, et répartition du chiffre d'affaires par saison : Images/fig5_saisonnalite.png`.
+Les graphiques sont enregistrés dans le dossier Images/.
 
 ## 8. Conclusion générale
 
