@@ -131,7 +131,7 @@ Plusieurs graphiques ont été réalisés avec Matplotlib :
 - [Ventes et profits par région](Images/fig3_regions.png).
 - [Profit selon les tranches de remise](Images/fig4_remises.png).
 - [Évolution des ventes et des profits par mois, et répartition du chiffre d'affaires par saison](Images/fig5_saisonnalite.png).
-[Les graphiques sont enregistrés dans le dossier](Images/).
+[Les graphiques sont enregistrés dans le dossier](Images).
 
 ## 8. Conclusion générale
 
